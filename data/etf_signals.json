@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-03",
-  "generatedAtUtc": "2026-12-03T21:07:43Z",
+  "generatedAtUtc": "2026-12-04T10:45:41Z",
   "coreTickers": [
     "QQQ",
     "SCHD",
@@ -149,7 +149,7 @@
       "prevClose": 666.26,
       "high52w": 762.86,
       "low52w": 555.6,
-      "volume": 35797996,
+      "volume": 39451400,
       "prices": [
         705.06,
         716.07,
@@ -282,11 +282,11 @@
     {
       "symbol": "SCHD",
       "group": "core",
-      "lastPrice": 35.58,
+      "lastPrice": 35.59,
       "prevClose": 35.6,
       "high52w": 36.38,
       "low52w": 27.21,
-      "volume": 24159228,
+      "volume": 24432900,
       "prices": [
         32.3,
         32.29,
@@ -413,17 +413,17 @@
         35.44,
         35.33,
         35.6,
-        35.58
+        35.59
       ]
     },
     {
       "symbol": "JEPI",
       "group": "core",
-      "lastPrice": 57.13,
+      "lastPrice": 57.14,
       "prevClose": 57.08,
       "high52w": 59.9,
       "low52w": 54.021,
-      "volume": 4797783,
+      "volume": 4808200,
       "prices": [
         55.52,
         55.35,
@@ -550,7 +550,7 @@
         56.81,
         56.79,
         57.08,
-        57.13
+        57.14
       ]
     },
     {
@@ -560,7 +560,7 @@
       "prevClose": 54.54,
       "high52w": 61.72,
       "low52w": 50.525,
-      "volume": 5901405,
+      "volume": 5957600,
       "prices": [
         58.9,
         59.63,
@@ -697,7 +697,7 @@
       "prevClose": 455.42,
       "high52w": 671.83,
       "low52w": 338.06,
-      "volume": 7927992,
+      "volume": 8322800,
       "prices": [
         569.69,
         598.16,
@@ -830,11 +830,11 @@
     {
       "symbol": "QLD",
       "group": "satellite",
-      "lastPrice": 76.47,
+      "lastPrice": 76.45,
       "prevClose": 75.11,
       "high52w": 101.62,
       "low52w": 56.6,
-      "volume": 5387362,
+      "volume": 5468500,
       "prices": [
         89.54,
         92.25,
@@ -961,17 +961,17 @@
         73.35,
         75.98,
         75.11,
-        76.47
+        76.45
       ]
     },
     {
       "symbol": "USD",
       "group": "satellite",
-      "lastPrice": 47.28,
+      "lastPrice": 47.22,
       "prevClose": 45.34,
       "high52w": 116.5,
       "low52w": 34.0,
-      "volume": 1324911,
+      "volume": 1363600,
       "prices": [
         88.68,
         95.25,
@@ -1098,17 +1098,17 @@
         43.68,
         47.51,
         45.34,
-        47.28
+        47.22
       ]
     },
     {
       "symbol": "SOXL",
       "group": "satellite",
-      "lastPrice": 47.685,
+      "lastPrice": 47.62,
       "prevClose": 42.1,
       "high52w": 302.0,
       "low52w": 24.61,
-      "volume": 246742886,
+      "volume": 255300100,
       "prices": [
         182.54,
         211.44,
@@ -1235,7 +1235,7 @@
         39.6,
         45.67,
         42.1,
-        47.69
+        47.62
       ]
     }
   ]
