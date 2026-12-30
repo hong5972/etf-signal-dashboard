@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-28",
-  "generatedAtUtc": "2026-12-29T03:55:14Z",
+  "generatedAtUtc": "2026-12-30T02:05:04Z",
   "coreTickers": [
     "QQQ",
     "SCHD",
@@ -149,7 +149,7 @@
       "prevClose": 680.84,
       "high52w": 762.86,
       "low52w": 555.6,
-      "volume": 28122900,
+      "volume": 28278700,
       "prices": [
         736.4,
         725.17,
@@ -286,7 +286,7 @@
       "prevClose": 34.82,
       "high52w": 36.38,
       "low52w": 27.28,
-      "volume": 26976200,
+      "volume": 27069400,
       "prices": [
         31.71,
         31.85,
@@ -560,7 +560,7 @@
       "prevClose": 55.57,
       "high52w": 61.72,
       "low52w": 50.525,
-      "volume": 5784400,
+      "volume": 5845700,
       "prices": [
         61.46,
         60.2,
@@ -697,7 +697,7 @@
       "prevClose": 448.65,
       "high52w": 671.83,
       "low52w": 359.86,
-      "volume": 6491500,
+      "volume": 6529300,
       "prices": [
         655.89,
         620.46,
@@ -834,7 +834,7 @@
       "prevClose": 77.81,
       "high52w": 101.62,
       "low52w": 56.6,
-      "volume": 4366800,
+      "volume": 4440100,
       "prices": [
         96.76,
         93.9,
@@ -1108,7 +1108,7 @@
       "prevClose": 38.77,
       "high52w": 302.0,
       "low52w": 24.61,
-      "volume": 164720600,
+      "volume": 168371300,
       "prices": [
         266.71,
         217.55,
